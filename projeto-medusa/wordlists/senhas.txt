@@ -1,0 +1,15 @@
+123456
+password
+admin
+root
+toor
+msfadmin
+12345678
+qwerty
+senha123
+letmein
+dvwa
+abc123
+test123
+batman
+trustno1

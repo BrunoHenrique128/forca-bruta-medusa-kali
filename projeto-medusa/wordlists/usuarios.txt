@@ -1,0 +1,15 @@
+admin
+administrator
+root
+user
+test
+guest
+msfadmin
+service
+backup
+dvwa
+www-data
+ftp
+anonymous
+postgres
+mysql
